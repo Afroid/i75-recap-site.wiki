@@ -85,6 +85,6 @@ npx jest -u
 </li>
 </ul>
 <hr>
-<p>Happy testing! 🎉</p></body></html><!--EndFragment-->
+<p>You better test or else the kitten gets it. </p></body></html><!--EndFragment-->
 </body>
 </html>
