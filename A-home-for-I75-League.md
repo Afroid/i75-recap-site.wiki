@@ -1,21 +1,15 @@
 # 🏠 Home
 
-Welcome to the **I75 League Recaps Wiki**! This is your go-to place for:
+    Welcome to the official repository for the I75 League, a private Fantasy Football league. This project transforms years of weekly email recaps into a clean, dynamic, modern web experience.
+    
+## Getting Started as a Dev
+    Access the README.md
 
--   **Overview**  
-    A quick intro to what this site is and why we built it.
-    
--   **Getting Started**  
-    Links to clone, install, and run the dev server.
-    
--   **Navigation**  
-    Where to find recaps, about/contact pages, and testing docs.
-    
--   **Changelog / Releases**  
-    How versions get bumped automatically when merging to _main_.
-    
--   **Roadmap**  
-    What’s next: unit/E2E testing, CMS exploration, dark mode, pagination, etc.
-    
+## 🧐 Roadmap
 
-> 👉 Jump to a section by clicking the sidebar links on the right.
+- Admin login per league
+- Multiple league support
+- Upload GIFs/screenshots to CDN - When website grows to multiple leagues
+- Dark mode - NTH
+- Mobile app - If there's enough demand
+    
