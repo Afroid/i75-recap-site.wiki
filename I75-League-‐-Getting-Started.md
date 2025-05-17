@@ -72,12 +72,3 @@ This will automatically fix basic formatting issues.
 * Husky + lint-staged — Pre-commit Git hooks
 * Vercel — Hosting (production build)
 * Node.js 20 — Runtime
-
-✅ Future Enhancements:
-
-* Admin login system for private leagues
-* Image uploads and GIF management
-* League-specific permissions
-* Dark mode
-* Improved mobile drawer experience
-* Dynamic playoff recaps
