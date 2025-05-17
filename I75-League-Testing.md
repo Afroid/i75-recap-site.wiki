@@ -13,7 +13,7 @@ Command | Description
 npm test | Run all tests once (uses jsdom environment)
 npm run test:watch | Run tests in watch mode (re-runs on file changes)
 npm run test:coverage | Run tests and generate coverage reports (HTML + text summary + lcov)
-npx jest <pattern> | Run only the matching test file(s), e.g.:npx jest pages/index.test.tsx
+npx jest <pattern> | Run only the matching test file(s), **e.g.**: npx jest pages/index.test.tsx
 npm test -- -u or npx jest -u | Update all snapshots
 
 
