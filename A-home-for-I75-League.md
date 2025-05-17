@@ -1,6 +1,6 @@
 # 🏠 Home
 
-    Welcome to the official repository for the I75 League, a private Fantasy Football league. This project transforms years of weekly email recaps into a clean, dynamic, modern web experience.
+Welcome to the official repository for the I75 League, a private Fantasy Football league. This project transforms years of weekly email recaps into a clean, dynamic, modern web experience.
     
 ## Getting Started as a Dev
     Access the README.md
